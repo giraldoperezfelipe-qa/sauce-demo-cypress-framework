@@ -32,6 +32,7 @@ cd sauce-demo-cypress-framework
 ```bash
 npx cypress run
 ```
+<img width="1917" height="962" alt="Screenshot 2026-12-21 220257" src="https://github.com/user-attachments/assets/08c762aa-98b5-49dd-b37c-fa499b874a53" />
 
 2. If you want to see the execution live, use:
 ```bash    
