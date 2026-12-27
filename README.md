@@ -1,6 +1,7 @@
 # Sauce demo cypress js framework
 
 This is a small, end-to-end automation testing demo built using JS and Cypress, targeting the demo e-commerce store SauceDemo.
+
 Note: A falling scenario exists in purpose. This scenario is indeed a bug!
 
 https://github.com/user-attachments/assets/b5c6adc1-6fc3-4d5a-b5fd-576deeb3440a
